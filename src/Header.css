@@ -1,0 +1,56 @@
+.header-site{
+   width: 100%;
+    height: 100%;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-evenly;
+    position: relative;
+    box-shadow: 1px 1px 2px 2px #f8f6f6;
+}
+.header-nav{
+    position: relative;
+}
+.img{
+    width: 100%;
+    height: auto;
+
+}
+.header-img{
+     margin-top: 16px;
+     margin-right: 20%;
+
+
+ }
+.header-nav li{
+    margin-right: 30px;
+    margin-top: 16px;
+    font-size: 1.5rem;
+    font-family: "2  Mitra_5 (MRT)";
+    font-weight: bold;
+
+
+}
+.header-nav li:hover{
+    color: palevioletred;
+}
+.header-nav ul{
+    display: flex;
+   list-style-type: none;
+    margin:0;
+    padding: 0;
+    cursor: pointer;
+
+
+}
+.svg-header{
+    color:whitesmoke;
+    background-color: red;
+    width:2.8%;
+    height:auto;
+   padding-top: 1%;
+    padding-bottom: 1%;
+    margin-right:10%;
+}
+.svg-header:hover{
+    cursor: pointer;
+}
